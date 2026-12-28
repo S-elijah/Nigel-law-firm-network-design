@@ -1,5 +1,7 @@
 # Nigel Law Firm Network: Requirements & Design
 
+![Nigel law firm network topology](Topology.png)
+
 Group 3 coursework for **Data Communication & Networking** at Victoria University Kampala. The project documents a proposed network for a small law firm with three floors, a server room, 22 users and 30 end devices.
 
 > **Status and scope:** A student design and Cisco Packet Tracer project, not a deployed law-firm network or a security assessment. The design details below are documented design intent; this README does not claim that every listed service or control was configured and tested in the `.pkt` file.
